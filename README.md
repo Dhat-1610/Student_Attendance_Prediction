@@ -1,5 +1,5 @@
 🎓 Student Attendance Prediction
-
+Topics : machine-learning, power-bi, python, scikit-learn, data-science , Linear Regression , Gradient Descent
 A simple machine learning project that predicts a student's attendance and finds students who may have low attendance (below 75%). The results are shown in a Power BI dashboard.
 
 **1. What problem does this solve?**
@@ -38,8 +38,9 @@ Find at-risk students	- Logistic Regression, Random Forest
 
 **5. Results**
 
-Attendance prediction: RMS,R² 
-At-risk prediction: Accuracy ,F1 score 
+Linear Regression: RMSE : 0.81 , R² : 4.1 
+Gradient Boosting : RMSE : 0.79 , R²: 4.5
+Random Forest : RMSE : 0.74 ,  R² : 4.9
 
 What I found:
 
