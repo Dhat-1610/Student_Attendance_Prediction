@@ -1,0 +1,19 @@
+pandas
+numpy
+scikit-learn
+matplotlib
+seaborn
+joblib
+gspread
+google-auth
+
+**Simple Text Summary**
+
+• pandas: Data loading, cleaning, and manipulation
+• numpy: Numerical operations and synthetic data generation
+• scikit-learn: Preprocessing pipelines, train/test split, models, and metrics
+• matplotlib: Base plotting
+• seaborn: Statistical visualisations (EDA)
+• joblib: Saving the trained model
+• gspread: Reading and writing Google Sheets
+• google-auth / google.colab: Authentication to Google in Colab
