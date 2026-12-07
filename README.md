@@ -1,5 +1,7 @@
-🎓 Student Attendance Prediction
+**🎓 Student Attendance Prediction**
+
 Topics : machine-learning, power-bi, python, scikit-learn, data-science , Linear Regression , Gradient Descent
+
 A simple machine learning project that predicts a student's attendance and finds students who may have low attendance (below 75%). The results are shown in a Power BI dashboard.
 
 **1. What problem does this solve?**
